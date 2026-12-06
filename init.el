@@ -1,5 +1,10 @@
 ;; -*- lexical-binding: t; -*-
 
+;; Reset GC threshold back to normal after startup
+(add-hook 'after-init-hook
+          (lambda ()
+            (setq gc-cons-threshold (* 16 1024 1024))))
+
 ;; Start maximized
 (add-to-list 'default-frame-alist '(fullscreen . maximized))
 
