@@ -131,14 +131,13 @@
           ("Protesilaos" "https://protesilaos.com/master.xml")))
 
 ;; Emacs theme
-(use-package tokyonight-themes
-  :vc (:url "https://github.com/xuchengpeng/tokyonight-themes")
+(use-package tokyo-night
   :config
-  (load-theme 'tokyonight-moon :no-confirm)
-  (tokyonight-themes-with-colors
+  (load-theme 'tokyo-night-moon :no-confirm)
+  (tokyo-night-with-colors
     (custom-set-faces
-     `(org-level-1 ((,c :foreground ,red)))
-     `(org-level-6 ((,c :foreground ,fg))))))
+     `(org-level-1 ((t :foreground ,tokyo-red)))
+     `(org-level-6 ((t :foreground ,tokyo-fg))))))
 
 (set-face-attribute 'variable-pitch nil
                     :family "DejaVu Serif"
