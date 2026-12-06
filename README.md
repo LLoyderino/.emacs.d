@@ -22,4 +22,3 @@ The following programs need to be installed externally in order for everything t
 
 - [Git](https://git-scm.com)
 - [aspell](http://aspell.net/) - (alternatively just use ispell)
-- [epdfinfo server](https://github.com/vedang/pdf-tools?tab=readme-ov-file#installing-the-epdfinfo-server) - Needed to run `pdf-tools`
